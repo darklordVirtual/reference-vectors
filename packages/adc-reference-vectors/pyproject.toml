@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "adc-reference-vectors"
-version = "0.1.1"
+version = "0.1.2"
 description = "Reference vectors for Agentic-Datacenter mandate statements, signed action authorizations and canonical JSON of signed authorizations."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -26,7 +26,7 @@ dependencies = []
 [project.urls]
 Source = "https://github.com/darklordVirtual/reference-vectors"
 Upstream = "https://github.com/agentic-datacenter/agentic-datacenter"
-Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/adc-reference-vectors-v0.1.1/packages/adc-reference-vectors/provenance/PROVENANCE.md"
+Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/adc-reference-vectors-v0.1.2/packages/adc-reference-vectors/provenance/PROVENANCE.md"
 Changelog = "https://github.com/darklordVirtual/reference-vectors/blob/main/packages/adc-reference-vectors/CHANGELOG.md"
 
 [project.scripts]
