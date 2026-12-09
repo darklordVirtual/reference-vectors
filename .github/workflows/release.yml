@@ -6,33 +6,40 @@ permissions: {contents: read}
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      env: ${{ steps.pkg.outputs.env }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install build cyclonedx-bom
-      - run: |
+      - id: pkg
+        run: |
           PKG="${GITHUB_REF_NAME%-v*}"
-          (cd packages/$PKG && python -m build && mkdir -p ../../sbom && cyclonedx-py environment -o ../../sbom/$PKG.cdx.json)
-          echo "PKG=$PKG" >> $GITHUB_ENV
+          case "$PKG" in
+            remora-research-vectors) ENV=pypi-remora ;;
+            aacp-reference-vectors)  ENV=pypi-aacp ;;
+            adc-reference-vectors)   ENV=pypi-adc ;;
+            *) echo "unknown package $PKG"; exit 1 ;;
+          esac
+          VER="${GITHUB_REF_NAME##*-v}"
+          grep -q "^version = \"$VER\"" "packages/$PKG/pyproject.toml" || { echo "tag $VER != pyproject version"; exit 1; }
+          echo "PKG=$PKG" >> "$GITHUB_ENV"
+          echo "env=$ENV" >> "$GITHUB_OUTPUT"
+      - run: pip install build twine pytest cyclonedx-bom
+      - run: |
+          cd "packages/$PKG"
+          pip install . && python -m pytest -q
+          python -m build
+          twine check --strict dist/*
+          mkdir -p ../../sbom && cyclonedx-py environment -o "../../sbom/$PKG.cdx.json"
       - uses: actions/upload-artifact@v4
         with: {name: dist, path: "packages/${{ env.PKG }}/dist/"}
       - uses: actions/upload-artifact@v4
         with: {name: sbom, path: sbom/}
-  testpypi:
+  pypi:
     needs: build
     runs-on: ubuntu-latest
-    environment: testpypi
-    permissions: {id-token: write}
-    steps:
-      - uses: actions/download-artifact@v4
-        with: {name: dist, path: d}
-      - uses: pypa/gh-action-pypi-publish@release/v1
-        with: {repository-url: "https://test.pypi.org/legacy/", packages-dir: d/, skip-existing: true}
-  pypi:
-    needs: testpypi
-    runs-on: ubuntu-latest
-    environment: pypi   # require manual approval in repo settings
+    environment: ${{ needs.build.outputs.env }}
     permissions: {id-token: write, attestations: write}
     steps:
       - uses: actions/download-artifact@v4
