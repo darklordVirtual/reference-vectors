@@ -1,0 +1,7 @@
+version = 1
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Stian Skogbrott"
+SPDX-License-Identifier = "Apache-2.0"
+# packages/remora-research-vectors/**  is BUSL-1.1; packages/adc-reference-vectors/** is MIT (annotate per directory before release)

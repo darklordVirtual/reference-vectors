@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: reference-vectors
+authors:
+  - family-names: Skogbrott
+    given-names: Stian
+version: 0.1.0

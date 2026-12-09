@@ -1,0 +1,32 @@
+{
+  "package": "adc-reference-vectors",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "data/LICENSE",
+      "sha256": "94e5398ec18a2f8af3bd369099e26ea77a8b5e3bd472fad354bf3fa379bba9cf"
+    },
+    {
+      "path": "data/action-authorization/v1/action-authorization-vectors.json",
+      "sha256": "8baf7f78e0152181cd87d140c38014ce977d78f271d0da946ae277f27afa4f3d"
+    },
+    {
+      "path": "data/canonical-json/v1/canonical-vectors.json",
+      "sha256": "853c281ecb8698cfa570fe70cba054cb672a1af87fa5459d36c43f964da308d7"
+    },
+    {
+      "path": "data/mandate-grant-bound/v2/mandate-vectors-grant-bound.json",
+      "sha256": "67a935a0b58e476159b076bc8a17a3e59298666d2068491b659bb72b55bd1620"
+    },
+    {
+      "path": "data/mandate/v2/mandate-vectors.json",
+      "sha256": "4602c3812d747eb6c506f7b2fa19d413b8a65b55a721b7474e07ab87883361b6"
+    },
+    {
+      "path": "data/suites.json",
+      "sha256": "90fddfa49720d4f25a82393fd158ccd321d5c16486ef242d97e4f207e281975c"
+    }
+  ],
+  "package_digest": "sha256:152b3d4c213f9a857176cc09c5e0509696dc637c49c65f676505809edbfe28cc"
+}

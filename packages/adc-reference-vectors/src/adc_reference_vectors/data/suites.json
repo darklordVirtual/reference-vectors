@@ -1,0 +1,26 @@
+[
+  {
+    "suite": "mandate/v2",
+    "cases": 30,
+    "file_sha256": "4602c3812d747eb6c506f7b2fa19d413b8a65b55a721b7474e07ab87883361b6",
+    "source_path": "docs/reference/mandate-vectors.json"
+  },
+  {
+    "suite": "mandate-grant-bound/v2",
+    "cases": 16,
+    "file_sha256": "67a935a0b58e476159b076bc8a17a3e59298666d2068491b659bb72b55bd1620",
+    "source_path": "docs/reference/mandate-vectors-grant-bound.json"
+  },
+  {
+    "suite": "action-authorization/v1",
+    "cases": 19,
+    "file_sha256": "8baf7f78e0152181cd87d140c38014ce977d78f271d0da946ae277f27afa4f3d",
+    "source_path": "docs/reference/action-authorization-vectors.json"
+  },
+  {
+    "suite": "canonical-json/v1",
+    "cases": 24,
+    "file_sha256": "853c281ecb8698cfa570fe70cba054cb672a1af87fa5459d36c43f964da308d7",
+    "source_path": "docs/reference/canonical-vectors.json"
+  }
+]

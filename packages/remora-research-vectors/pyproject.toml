@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "remora-research-vectors"
+version = "0.1.0"
+description = "Frozen, digest-pinned test vectors for REMORA signed authority, execution leases, audit chains and effect evidence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "BUSL-1.1"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Stian Skogbrott" }]
+maintainers = [{ name = "Luftfiber AS", email = "support@luftfiber.no" }]
+keywords = ["test-vectors", "conformance", "agent-governance", "authorization", "provenance"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Topic :: Security",
+  "Topic :: Software Development :: Testing",
+  "Programming Language :: Python :: 3",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/darklordVirtual/reference-vectors"
+Upstream = "https://github.com/darklordVirtual/REMORA-research"
+Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/remora-research-vectors-v0.1.0/packages/remora-research-vectors/provenance/PROVENANCE.md"
+Changelog = "https://github.com/darklordVirtual/reference-vectors/blob/main/packages/remora-research-vectors/CHANGELOG.md"
+
+[project.scripts]
+remora-research-vectors = "remora_research_vectors.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/remora_research_vectors"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "provenance", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"]

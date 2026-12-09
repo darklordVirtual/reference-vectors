@@ -1,0 +1,41 @@
+name: release
+on:
+  push:
+    tags: ["remora-research-vectors-v*", "aacp-reference-vectors-v*", "adc-reference-vectors-v*"]
+permissions: {contents: read}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install build cyclonedx-bom
+      - run: |
+          PKG="${GITHUB_REF_NAME%-v*}"
+          (cd packages/$PKG && python -m build && mkdir -p ../../sbom && cyclonedx-py environment -o ../../sbom/$PKG.cdx.json)
+          echo "PKG=$PKG" >> $GITHUB_ENV
+      - uses: actions/upload-artifact@v4
+        with: {name: dist, path: "packages/${{ env.PKG }}/dist/"}
+      - uses: actions/upload-artifact@v4
+        with: {name: sbom, path: sbom/}
+  testpypi:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: testpypi
+    permissions: {id-token: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: dist, path: d}
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with: {repository-url: "https://test.pypi.org/legacy/", packages-dir: d/, skip-existing: true}
+  pypi:
+    needs: testpypi
+    runs-on: ubuntu-latest
+    environment: pypi   # require manual approval in repo settings
+    permissions: {id-token: write, attestations: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: dist, path: d}
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with: {packages-dir: d/, attestations: true}

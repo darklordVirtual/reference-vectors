@@ -1,0 +1,82 @@
+[
+  {
+    "path": "data/mandate/v2/mandate-vectors.json",
+    "sha256": "4602c3812d747eb6c506f7b2fa19d413b8a65b55a721b7474e07ab87883361b6",
+    "origin": {
+      "repo": "https://github.com/agentic-datacenter/agentic-datacenter",
+      "commit": "37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18",
+      "path": "docs/reference/mandate-vectors.json",
+      "sha256": "4602c3812d747eb6c506f7b2fa19d413b8a65b55a721b7474e07ab87883361b6",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "MIT",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false
+  },
+  {
+    "path": "data/mandate-grant-bound/v2/mandate-vectors-grant-bound.json",
+    "sha256": "67a935a0b58e476159b076bc8a17a3e59298666d2068491b659bb72b55bd1620",
+    "origin": {
+      "repo": "https://github.com/agentic-datacenter/agentic-datacenter",
+      "commit": "37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18",
+      "path": "docs/reference/mandate-vectors-grant-bound.json",
+      "sha256": "67a935a0b58e476159b076bc8a17a3e59298666d2068491b659bb72b55bd1620",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "MIT",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false
+  },
+  {
+    "path": "data/action-authorization/v1/action-authorization-vectors.json",
+    "sha256": "8baf7f78e0152181cd87d140c38014ce977d78f271d0da946ae277f27afa4f3d",
+    "origin": {
+      "repo": "https://github.com/agentic-datacenter/agentic-datacenter",
+      "commit": "37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18",
+      "path": "docs/reference/action-authorization-vectors.json",
+      "sha256": "8baf7f78e0152181cd87d140c38014ce977d78f271d0da946ae277f27afa4f3d",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "MIT",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false
+  },
+  {
+    "path": "data/canonical-json/v1/canonical-vectors.json",
+    "sha256": "853c281ecb8698cfa570fe70cba054cb672a1af87fa5459d36c43f964da308d7",
+    "origin": {
+      "repo": "https://github.com/agentic-datacenter/agentic-datacenter",
+      "commit": "37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18",
+      "path": "docs/reference/canonical-vectors.json",
+      "sha256": "853c281ecb8698cfa570fe70cba054cb672a1af87fa5459d36c43f964da308d7",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "MIT",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false
+  }
+]

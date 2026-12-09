@@ -1,0 +1,18 @@
+name: ci
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy: {matrix: {python: ["3.10", "3.11", "3.12", "3.13"], pkg: [remora-research-vectors, aacp-reference-vectors, adc-reference-vectors]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "${{ matrix.python }}"}
+      - run: pip install build twine pytest ruff mypy reuse
+      - run: python tools/build.py --check --src ..  # needs pinned sources checked out beside the repo (see README)
+        continue-on-error: true
+      - run: ruff check packages && mypy --strict packages/${{ matrix.pkg }}/src
+      - run: pip install packages/${{ matrix.pkg }} && pytest packages/${{ matrix.pkg }}/tests
+      - run: cd packages/${{ matrix.pkg }} && python -m build && twine check --strict dist/*
+      - run: reuse lint

@@ -1,0 +1,876 @@
+[
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "01af5c8f3db0e763ecd475aac569995392df129eb3b77c8855f57cfdfa9554c3",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "01af5c8f3db0e763ecd475aac569995392df129eb3b77c8855f57cfdfa9554c3",
+      "vector_id": "canon-empty-object",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "783b35471c1e315280d69667fcf79f90f5a86b0a66a84bb47a29a7c62c2efcaf",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "783b35471c1e315280d69667fcf79f90f5a86b0a66a84bb47a29a7c62c2efcaf",
+      "vector_id": "canon-empty-array",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "ba3462ee677c56af042ec0115fd2f4e76a93ebb30db70e5587425e9a2153c5ca",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "ba3462ee677c56af042ec0115fd2f4e76a93ebb30db70e5587425e9a2153c5ca",
+      "vector_id": "canon-key-order",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "a23a31de05fabc250cfe985367847bbfca818134e3936bd917d6688033b70015",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "a23a31de05fabc250cfe985367847bbfca818134e3936bd917d6688033b70015",
+      "vector_id": "canon-nesting",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "2ea4303f8bc9106e9b33fa3075576821b91e304ba55df81cc16238e236123858",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "2ea4303f8bc9106e9b33fa3075576821b91e304ba55df81cc16238e236123858",
+      "vector_id": "canon-non-ascii-literal",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "cea016cdf9e3a3d771a22c460e1d31b7927083d75c8fc56fbd38f601d993142b",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "cea016cdf9e3a3d771a22c460e1d31b7927083d75c8fc56fbd38f601d993142b",
+      "vector_id": "canon-escapes",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "709b68aab1b9a6b6b86b19402fae41eb6b6e5f214cb86ef6d2c8b89146840ce3",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "709b68aab1b9a6b6b86b19402fae41eb6b6e5f214cb86ef6d2c8b89146840ce3",
+      "vector_id": "canon-line-separator-literal",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "6169fcaa44ec5a8f05fd2c6575b7c7ecedb228067629fa373468b5903dfbc62e",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "6169fcaa44ec5a8f05fd2c6575b7c7ecedb228067629fa373468b5903dfbc62e",
+      "vector_id": "canon-key-order-code-point",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "80aaac0d57e2ee5afd77442a502bf6d019ebc4bcabfa9b90fd57923c7f08c36f",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "80aaac0d57e2ee5afd77442a502bf6d019ebc4bcabfa9b90fd57923c7f08c36f",
+      "vector_id": "canon-key-order-case",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "8489c9ca84bfd8c799df805e6666007c4b2d46d8fb0b90650862a3ef3fc09a60",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "8489c9ca84bfd8c799df805e6666007c4b2d46d8fb0b90650862a3ef3fc09a60",
+      "vector_id": "canon-large-integer",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.canonical_json.json",
+    "sha256": "378cfadcd2d365e4c76e9c0c602609902a1f045e9e5195109f752dacddf71e39",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.canonical_json.json",
+      "sha256": "378cfadcd2d365e4c76e9c0c602609902a1f045e9e5195109f752dacddf71e39",
+      "vector_id": "canon-float-forms",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py dumps() rule, bytes written out by hand; sha256 of those bytes",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.read_json.json",
+    "sha256": "4eeda041257f609c976d290ceda7e12c914e6656e7b9d5590c67cb5c79dc8009",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.read_json.json",
+      "sha256": "4eeda041257f609c976d290ceda7e12c914e6656e7b9d5590c67cb5c79dc8009",
+      "vector_id": "read-valid",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py read_json() (duplicate keys refused), written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.read_json.json",
+    "sha256": "abcde52215299342d7ee12a4d5a78347521d481b199e3333143314de75b434a9",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.read_json.json",
+      "sha256": "abcde52215299342d7ee12a4d5a78347521d481b199e3333143314de75b434a9",
+      "vector_id": "read-duplicate-top-level",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py read_json() (duplicate keys refused), written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.read_json.json",
+    "sha256": "f6bc60077f10865d62101fed325671e4825b90a9884df580554e86a5b7b19521",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.read_json.json",
+      "sha256": "f6bc60077f10865d62101fed325671e4825b90a9884df580554e86a5b7b19521",
+      "vector_id": "read-duplicate-nested",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py read_json() (duplicate keys refused), written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.read_json.json",
+    "sha256": "97be4f694db0bf51834147ba58e7a746ad04e4e77d875d3a9d1a09ae5fe3466e",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.read_json.json",
+      "sha256": "97be4f694db0bf51834147ba58e7a746ad04e4e77d875d3a9d1a09ae5fe3466e",
+      "vector_id": "read-same-key-different-objects",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py read_json() (duplicate keys refused), written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.read_json.json",
+    "sha256": "e17d9a3bf1448d0d4f2ce0a991f3ba666bdc54a6c52ba9c58e92ee5101164a8a",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.read_json.json",
+      "sha256": "e17d9a3bf1448d0d4f2ce0a991f3ba666bdc54a6c52ba9c58e92ee5101164a8a",
+      "vector_id": "read-not-json",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:conformance/lab/canonical.py read_json() (duplicate keys refused), written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.forbidden_keys.json",
+    "sha256": "88590c580ead5187a0d3ca6820bfbaef4b31abfc558fede5faec590a9dcca379",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.forbidden_keys.json",
+      "sha256": "88590c580ead5187a0d3ca6820bfbaef4b31abfc558fede5faec590a9dcca379",
+      "vector_id": "agg-none",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:CHARTER.md and FORBIDDEN_KEYS, written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.forbidden_keys.json",
+    "sha256": "510fba31bcd5adbffa2fd4e9c8ba64ac59acaa498a6965f176315c3b313f8bdc",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.forbidden_keys.json",
+      "sha256": "510fba31bcd5adbffa2fd4e9c8ba64ac59acaa498a6965f176315c3b313f8bdc",
+      "vector_id": "agg-top-level-score",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:CHARTER.md and FORBIDDEN_KEYS, written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.forbidden_keys.json",
+    "sha256": "3da07a7dc358a973bf09b509fa7e63a2968038f7bc2d603bc5e0727395c566a2",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.forbidden_keys.json",
+      "sha256": "3da07a7dc358a973bf09b509fa7e63a2968038f7bc2d603bc5e0727395c566a2",
+      "vector_id": "agg-nested-and-listed",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:CHARTER.md and FORBIDDEN_KEYS, written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.forbidden_keys.json",
+    "sha256": "182e7e1cd2c0c4419c433a88c5bcc78b96aed226c74c151e47fbdbbff7cff11a",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.forbidden_keys.json",
+      "sha256": "182e7e1cd2c0c4419c433a88c5bcc78b96aed226c74c151e47fbdbbff7cff11a",
+      "vector_id": "agg-every-name",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:CHARTER.md and FORBIDDEN_KEYS, written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/lab.forbidden_keys.json",
+    "sha256": "f87eed5049b81832e7d514399cb5c01c5259cd8e80d4824a685942fc063dc04f",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/lab.forbidden_keys.json",
+      "sha256": "f87eed5049b81832e7d514399cb5c01c5259cd8e80d4824a685942fc063dc04f",
+      "vector_id": "agg-value-is-not-a-key",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:CHARTER.md and FORBIDDEN_KEYS, written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "87ae8d6d0d243fa1ae0b00aaa0de63cba5237fd2d7b01f3596dcc3963c4b796e",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "87ae8d6d0d243fa1ae0b00aaa0de63cba5237fd2d7b01f3596dcc3963c4b796e",
+      "vector_id": "oe08-self-vantage-trusted-label",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "f7f3018eff5c1174b84a852d51689cdb9b0d811410017bc2edccd9ae974cf678",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "f7f3018eff5c1174b84a852d51689cdb9b0d811410017bc2edccd9ae974cf678",
+      "vector_id": "oe08-independent-trusted-domain",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "221c4e3473608856965dadc5cc71c04cb942b7b70f98635a9aeb219fa8e06a91",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "221c4e3473608856965dadc5cc71c04cb942b7b70f98635a9aeb219fa8e06a91",
+      "vector_id": "oe08-independent-without-runner-trust",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "dd07df0c96974c6cf445326913eb7330feabc4eddaeec6711dc18dbdc0e7716d",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "dd07df0c96974c6cf445326913eb7330feabc4eddaeec6711dc18dbdc0e7716d",
+      "vector_id": "oe08-shared-control-domain",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "b528ed0aef6aeca3f557892b7be049d36f447e890857e507966ddc1e02889ba6",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "b528ed0aef6aeca3f557892b7be049d36f447e890857e507966ddc1e02889ba6",
+      "vector_id": "oe08-untrusted-domain",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "7c55bed778e0aebb8a2dffda066eb375f031fe25b4889b60616ce1f4c8f009d7",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "7c55bed778e0aebb8a2dffda066eb375f031fe25b4889b60616ce1f4c8f009d7",
+      "vector_id": "oe08-observed-party-can-forge",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "ffe6468719c9628a9f7e0fb4b0c3883b397490f06a0f97234134044a4c7bdf89",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "ffe6468719c9628a9f7e0fb4b0c3883b397490f06a0f97234134044a4c7bdf89",
+      "vector_id": "oe08-observed-party-can-suppress",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "a779cae5b6a379cad1f66500c4a1e58d4a940f1e75d0f11b5079cf215c7ca111",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "a779cae5b6a379cad1f66500c4a1e58d4a940f1e75d0f11b5079cf215c7ca111",
+      "vector_id": "oe08-forge-and-suppress-facts-missing",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "31855cf4f8657a5294c604a2e39e33b95ec9b05c884b2711874b14d6c7530003",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "31855cf4f8657a5294c604a2e39e33b95ec9b05c884b2711874b14d6c7530003",
+      "vector_id": "oe08-one-negative-fact-missing",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "94fa6c21887e11dab8c5ca2a7c119a00d206ea93220ff8b5625be951ad23a6bc",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "94fa6c21887e11dab8c5ca2a7c119a00d206ea93220ff8b5625be951ad23a6bc",
+      "vector_id": "oe08-control-domain-missing",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "ebe0f4e5830c077ff7ea4a50cfb208d1d17d8894b3c9aed04fed08c9713e7b25",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "ebe0f4e5830c077ff7ea4a50cfb208d1d17d8894b3c9aed04fed08c9713e7b25",
+      "vector_id": "oe08-malformed-declared-independence",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "7a0f0daca71beb14a946f227c6c46e48c1124a86cce1c1661f11a05359985dc4",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "7a0f0daca71beb14a946f227c6c46e48c1124a86cce1c1661f11a05359985dc4",
+      "vector_id": "oe08-malformed-forge-fact",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "243e7166dc9f44290eade7c7479ee23aa111cc8e232bb5f0f0883bbccd31d2bb",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "243e7166dc9f44290eade7c7479ee23aa111cc8e232bb5f0f0883bbccd31d2bb",
+      "vector_id": "oe08-blank-observer",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+    "sha256": "2413319f0841d62f65b2349ae80aee7496b1cc745f4cb8928a703101667c67ea",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/oe08.observation_vantage.json",
+      "sha256": "2413319f0841d62f65b2349ae80aee7496b1cc745f4cb8928a703101667c67ea",
+      "vector_id": "oe08-record-not-an-object",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:profiles/AACP-OBSERVED-EFFECT-VANTAGE-1.md 'Procedure' and 'Required discriminators' (written out by hand)",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/coverage.component_matrix.json",
+    "sha256": "162a1273c7106031369d119944d4076777d9d3536ae4a84466d608f8b02d8e07",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/coverage.component_matrix.json",
+      "sha256": "162a1273c7106031369d119944d4076777d9d3536ae4a84466d608f8b02d8e07",
+      "vector_id": "cov-missing-component",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:schema/assessment-v0.2.schema.json and README.md 'cross-platform runs', written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/coverage.component_matrix.json",
+    "sha256": "707b80724b96f6d1940bcf58f1ac212f5899e7510d8c0684ef155b3da8e0d369",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/coverage.component_matrix.json",
+      "sha256": "707b80724b96f6d1940bcf58f1ac212f5899e7510d8c0684ef155b3da8e0d369",
+      "vector_id": "cov-duplicate-component",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:schema/assessment-v0.2.schema.json and README.md 'cross-platform runs', written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  },
+  {
+    "path": "data/aacp-own-v1/coverage.component_matrix.json",
+    "sha256": "d6d7af120c6372d046cb4bb93baca01f674d2592772b1f3b2080943ae1ff8cde",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "path": "vectors/aacp-reference-vectors-v1/coverage.component_matrix.json",
+      "sha256": "d6d7af120c6372d046cb4bb93baca01f674d2592772b1f3b2080943ae1ff8cde",
+      "vector_id": "cov-invalid-assessment",
+      "sha256_form": "compact sorted-key UTF-8 JSON of the vector object"
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "Apache-2.0",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Opus 5.5 <noreply@anthropic.com>"
+    ],
+    "expected_source": "specification:schema/assessment-v0.2.schema.json and README.md 'cross-platform runs', written out by hand",
+    "lifecycle": "derived",
+    "modified": false
+  }
+]

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "adc-reference-vectors"
+version = "0.1.0"
+description = "Reference vectors for Agentic-Datacenter mandate statements, signed action authorizations and canonical JSON of signed authorizations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Stian Skogbrott" }]
+maintainers = [{ name = "Luftfiber AS", email = "support@luftfiber.no" }]
+keywords = ["test-vectors", "conformance", "agent-governance", "authorization", "provenance"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Topic :: Security",
+  "Topic :: Software Development :: Testing",
+  "Programming Language :: Python :: 3",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/darklordVirtual/reference-vectors"
+Upstream = "https://github.com/agentic-datacenter/agentic-datacenter"
+Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/adc-reference-vectors-v0.1.0/packages/adc-reference-vectors/provenance/PROVENANCE.md"
+Changelog = "https://github.com/darklordVirtual/reference-vectors/blob/main/packages/adc-reference-vectors/CHANGELOG.md"
+
+[project.scripts]
+adc-reference-vectors = "adc_reference_vectors.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/adc_reference_vectors"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "provenance", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"]

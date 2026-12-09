@@ -1,0 +1,783 @@
+[
+  {
+    "path": "data/signature/v1/MANIFEST.sha256",
+    "sha256": "421816d5e48106cf36f37e04003ebea40238c1a4c1a71659bbd7541c4dfb6d5a",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v1/MANIFEST.sha256",
+      "sha256": "421816d5e48106cf36f37e04003ebea40238c1a4c1a71659bbd7541c4dfb6d5a",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v1/audit_chain.json",
+    "sha256": "7fc802d413400b005896212c94a803a952396d54b88ac169d8895fb60ddf01ed",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v1/audit_chain.json",
+      "sha256": "7fc802d413400b005896212c94a803a952396d54b88ac169d8895fb60ddf01ed",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v1/execution_lease.json",
+    "sha256": "7dda36ff3d502946f4299619246480ad27ff10f7831bd46a556d5c1440d19a5f",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v1/execution_lease.json",
+      "sha256": "7dda36ff3d502946f4299619246480ad27ff10f7831bd46a556d5c1440d19a5f",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v1/policy_grant.json",
+    "sha256": "23462ce715698ea5eeceee794a8ecc46d69ebbfb4a71c1e16eaf3d3023347ef1",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v1/policy_grant.json",
+      "sha256": "23462ce715698ea5eeceee794a8ecc46d69ebbfb4a71c1e16eaf3d3023347ef1",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v2/MANIFEST.sha256",
+    "sha256": "c75a9648c7857247fbdb1a163b76509bdc0a370327656c29765a24353e595942",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v2/MANIFEST.sha256",
+      "sha256": "c75a9648c7857247fbdb1a163b76509bdc0a370327656c29765a24353e595942",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v2/audit_chain.json",
+    "sha256": "29cf038b07f78930f2d3802c3fdf239c1dbb61ccda99bfe24e682f0badd34050",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v2/audit_chain.json",
+      "sha256": "29cf038b07f78930f2d3802c3fdf239c1dbb61ccda99bfe24e682f0badd34050",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v2/execution_lease.json",
+    "sha256": "4866210d9ada3dc5efb37bf1466eec82f9b264b8b37f0b1f85b50ad5a72e4fc6",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v2/execution_lease.json",
+      "sha256": "4866210d9ada3dc5efb37bf1466eec82f9b264b8b37f0b1f85b50ad5a72e4fc6",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v2/policy_grant.json",
+    "sha256": "649f031048d71fffe4ffc8a7c90f834a4dbe352cec459a387688f670b35ce9ce",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v2/policy_grant.json",
+      "sha256": "649f031048d71fffe4ffc8a7c90f834a4dbe352cec459a387688f670b35ce9ce",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v3/MANIFEST.sha256",
+    "sha256": "dba2361787961844528ceb7001d7c52671a2a21dd35896271ddd65967b18234b",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v3/MANIFEST.sha256",
+      "sha256": "dba2361787961844528ceb7001d7c52671a2a21dd35896271ddd65967b18234b",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/signature/v3/policy_grant.json",
+    "sha256": "b05237b0ba1f726cbff355922a3c087bf2d86102e1e795e78e1e4d8efc63a99b",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "vectors/v3/policy_grant.json",
+      "sha256": "b05237b0ba1f726cbff355922a3c087bf2d86102e1e795e78e1e4d8efc63a99b",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/runtime-surface-e7-v0.1/README.md",
+    "sha256": "a12c3da58dd79e651a5a7cd8526d5b6e4ca6a1a24a176bfc0e13d6182540ae15",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/runtime-surface-e7-v0.1/README.md",
+      "sha256": "a12c3da58dd79e651a5a7cd8526d5b6e4ca6a1a24a176bfc0e13d6182540ae15",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "manifest: EXTERNAL_RUN_PENDING; register: EXTERNALLY_VERIFIED (#824)",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/runtime-surface-e7-v0.1/claim-packet.json",
+    "sha256": "6c140d12f66e06aa3ae60e6aec62e38836509a91a32056649520f2bbb8aa2833",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/runtime-surface-e7-v0.1/claim-packet.json",
+      "sha256": "6c140d12f66e06aa3ae60e6aec62e38836509a91a32056649520f2bbb8aa2833",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "manifest: EXTERNAL_RUN_PENDING; register: EXTERNALLY_VERIFIED (#824)",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/runtime-surface-e7-v0.1/fixtures.json",
+    "sha256": "b09b937ad263169682fd0d6175564d084b4a61f5c996adb1237fd2eac31aaccf",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/runtime-surface-e7-v0.1/fixtures.json",
+      "sha256": "b09b937ad263169682fd0d6175564d084b4a61f5c996adb1237fd2eac31aaccf",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "manifest: EXTERNAL_RUN_PENDING; register: EXTERNALLY_VERIFIED (#824)",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/runtime-surface-e7-v0.1/manifest.json",
+    "sha256": "f67b6a88ec79219a567b5d47b528f9c47437d6ae6a42bec94d6d5d6c85379ddf",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/runtime-surface-e7-v0.1/manifest.json",
+      "sha256": "f67b6a88ec79219a567b5d47b528f9c47437d6ae6a42bec94d6d5d6c85379ddf",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "manifest: EXTERNAL_RUN_PENDING; register: EXTERNALLY_VERIFIED (#824)",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/runtime-surface-e7-v0.1/reference_verifier.py.txt",
+    "sha256": "3b8525a5d5b570a9e736c3b8c6f31053b49268965540bb098147a2e10ec1e388",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/runtime-surface-e7-v0.1/reference_verifier.py",
+      "sha256": "3b8525a5d5b570a9e736c3b8c6f31053b49268965540bb098147a2e10ec1e388",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": null,
+    "expected_source": null,
+    "lifecycle": "manifest: EXTERNAL_RUN_PENDING; register: EXTERNALLY_VERIFIED (#824)",
+    "modified": false,
+    "renamed_from": "reference_verifier.py"
+  },
+  {
+    "path": "data/interop/runtime-surface-e7-v0.1/verifier-request.json",
+    "sha256": "d9241cebf42d539767bf161e33557dfafc6d34f14fa842d55138a05e359d6119",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/runtime-surface-e7-v0.1/verifier-request.json",
+      "sha256": "d9241cebf42d539767bf161e33557dfafc6d34f14fa842d55138a05e359d6119",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "manifest: EXTERNAL_RUN_PENDING; register: EXTERNALLY_VERIFIED (#824)",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/effect-evidence-v1/README.md",
+    "sha256": "a098e7e9f25902a2eac43343d520b5f8f148e51e884dadb247e529b70993952f",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/effect-evidence-v1/README.md",
+      "sha256": "a098e7e9f25902a2eac43343d520b5f8f148e51e884dadb247e529b70993952f",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/effect-evidence-v1/claim-packet.json",
+    "sha256": "b00afa69d78732842dd8ba013e1726e408b79ed68c7962c9ba2dec09dfe25a03",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/effect-evidence-v1/claim-packet.json",
+      "sha256": "b00afa69d78732842dd8ba013e1726e408b79ed68c7962c9ba2dec09dfe25a03",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/effect-evidence-v1/fixtures.json",
+    "sha256": "676978802d981f11ae0a40ba9c13ced4b41f302c8c40370eb3dd883e2b716e66",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/effect-evidence-v1/fixtures.json",
+      "sha256": "676978802d981f11ae0a40ba9c13ced4b41f302c8c40370eb3dd883e2b716e66",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/effect-evidence-v1/manifest.json",
+    "sha256": "bbe7763380a5574b75bed3b7ce5654814448a57758a0b5f39c26aa280373dd21",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/effect-evidence-v1/manifest.json",
+      "sha256": "bbe7763380a5574b75bed3b7ce5654814448a57758a0b5f39c26aa280373dd21",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/effect-evidence-v1/reference_verifier.py.txt",
+    "sha256": "0c135d10c3f6e7e5bac64c98397d134be343137d16c7e8572689435f728d12d5",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/effect-evidence-v1/reference_verifier.py",
+      "sha256": "0c135d10c3f6e7e5bac64c98397d134be343137d16c7e8572689435f728d12d5",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": "reference_verifier.py"
+  },
+  {
+    "path": "data/interop/effect-evidence-v1/verifier-request.json",
+    "sha256": "a9413e4d4b2daa74e4a17246c9a7e33bf5ab293b66dc55859c94bc5ab5c3181b",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/effect-evidence-v1/verifier-request.json",
+      "sha256": "a9413e4d4b2daa74e4a17246c9a7e33bf5ab293b66dc55859c94bc5ab5c3181b",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/exact-call-binding-v1/README.md",
+    "sha256": "7ba5800a490473e8c637d460ba34312affb38fdded858b28db17084b5658fafa",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/exact-call-binding-v1/README.md",
+      "sha256": "7ba5800a490473e8c637d460ba34312affb38fdded858b28db17084b5658fafa",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/exact-call-binding-v1/claim-packet.json",
+    "sha256": "1f47fbe5810338b90dc22305ff6cd5cde738620b48a6b441ab1e24bc1d214f2f",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/exact-call-binding-v1/claim-packet.json",
+      "sha256": "1f47fbe5810338b90dc22305ff6cd5cde738620b48a6b441ab1e24bc1d214f2f",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/exact-call-binding-v1/fixtures.json",
+    "sha256": "4a9b43747c762c7dc73382e588c0477693b00449f8a6233dc93eabbc801aac95",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/exact-call-binding-v1/fixtures.json",
+      "sha256": "4a9b43747c762c7dc73382e588c0477693b00449f8a6233dc93eabbc801aac95",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/exact-call-binding-v1/manifest.json",
+    "sha256": "db9006d00ee55c03882b21d117f38015ee27e33f3a06963dee95e6a33b2c4d8b",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/exact-call-binding-v1/manifest.json",
+      "sha256": "db9006d00ee55c03882b21d117f38015ee27e33f3a06963dee95e6a33b2c4d8b",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/exact-call-binding-v1/reference_verifier.py.txt",
+    "sha256": "71daad03d965b3a294cb2f02e0bc88144b40401d17d60980704efadb9f997b02",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/exact-call-binding-v1/reference_verifier.py",
+      "sha256": "71daad03d965b3a294cb2f02e0bc88144b40401d17d60980704efadb9f997b02",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": "reference_verifier.py"
+  },
+  {
+    "path": "data/interop/exact-call-binding-v1/verifier-request.json",
+    "sha256": "e79ac4855f9eb8fa323cc2e98ccad96ded2390cedd6564767d154f59831edb29",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/exact-call-binding-v1/verifier-request.json",
+      "sha256": "e79ac4855f9eb8fa323cc2e98ccad96ded2390cedd6564767d154f59831edb29",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/fresh-authority-v1/README.md",
+    "sha256": "791b9092c3e5e44959712107624396dd443824c7d18657946b5fcb8db3b86830",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/fresh-authority-v1/README.md",
+      "sha256": "791b9092c3e5e44959712107624396dd443824c7d18657946b5fcb8db3b86830",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/fresh-authority-v1/claim-packet.json",
+    "sha256": "7a283ebd44cc5a2be867577ba01354fd73453f5626743b6f4bdfffc50d029bb6",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/fresh-authority-v1/claim-packet.json",
+      "sha256": "7a283ebd44cc5a2be867577ba01354fd73453f5626743b6f4bdfffc50d029bb6",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/fresh-authority-v1/fixtures.json",
+    "sha256": "77327dc7911f0046f558536e454ed981f96f92d1025d6c11893ef7d625741276",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/fresh-authority-v1/fixtures.json",
+      "sha256": "77327dc7911f0046f558536e454ed981f96f92d1025d6c11893ef7d625741276",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/fresh-authority-v1/manifest.json",
+    "sha256": "0a58a033c9724984cb42452af32642efa815e14de187af17be662970f6460aee",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/fresh-authority-v1/manifest.json",
+      "sha256": "0a58a033c9724984cb42452af32642efa815e14de187af17be662970f6460aee",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/interop/fresh-authority-v1/reference_verifier.py.txt",
+    "sha256": "ec13b88807b74021f18a64b997088465d65b7fd780bfcfc7bf17b797f4d50d0a",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/fresh-authority-v1/reference_verifier.py",
+      "sha256": "ec13b88807b74021f18a64b997088465d65b7fd780bfcfc7bf17b797f4d50d0a",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": "reference_verifier.py"
+  },
+  {
+    "path": "data/interop/fresh-authority-v1/verifier-request.json",
+    "sha256": "ffa0dcd7ad2dc83f7d040600362cfc3ab9a9b8399b5a8266ebd862d5e6ed3c4b",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "artifacts/interop/fresh-authority-v1/verifier-request.json",
+      "sha256": "ffa0dcd7ad2dc83f7d040600362cfc3ab9a9b8399b5a8266ebd862d5e6ed3c4b",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5.1 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "REPRODUCED",
+    "modified": false,
+    "renamed_from": null
+  },
+  {
+    "path": "data/canonical-json/v1/canonical_json_vectors_v1.json",
+    "sha256": "699dae0da92830e22e564651483f52704bb571f2cbd9af5c45c9afae62172c82",
+    "origin": {
+      "repo": "https://github.com/darklordVirtual/REMORA-research",
+      "commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "path": "tests/golden/canonical_json_vectors_v1.json",
+      "sha256": "699dae0da92830e22e564651483f52704bb571f2cbd9af5c45c9afae62172c82",
+      "vector_id": null
+    },
+    "copyright": "Copyright (c) 2026 Stian Skogbrott",
+    "license": "BUSL-1.1",
+    "authors": [
+      "Stian Skogbrott"
+    ],
+    "ai_assistance": [
+      "Claude Fable 5 <noreply@anthropic.com>"
+    ],
+    "expected_source": null,
+    "lifecycle": "frozen",
+    "modified": false,
+    "renamed_from": null
+  }
+]

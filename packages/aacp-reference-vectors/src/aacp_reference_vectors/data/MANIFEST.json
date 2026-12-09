@@ -1,0 +1,36 @@
+{
+  "package": "aacp-reference-vectors",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "data/LICENSE",
+      "sha256": "0c2296df49652ad2ff6791f5fb8e80708ec4f07a773eabff7d98abc86e899751"
+    },
+    {
+      "path": "data/aacp-own-v1/coverage.component_matrix.json",
+      "sha256": "681304ca5919492383e375656365878e0902a21c5a37ba78a02c44039d56d915"
+    },
+    {
+      "path": "data/aacp-own-v1/lab.canonical_json.json",
+      "sha256": "e55a67490d424bba41624364cfcb5641404bf8096d5f141f7c7de39599c7b600"
+    },
+    {
+      "path": "data/aacp-own-v1/lab.forbidden_keys.json",
+      "sha256": "fa0a66d474b65a2bf82e1e4c334cdb2d79f9cfbabe6c836c02b356baef6d11d3"
+    },
+    {
+      "path": "data/aacp-own-v1/lab.read_json.json",
+      "sha256": "2e39ff4b80c96551b9e17a8b3915501bb92a093f4a64a64d186a729cf48b5629"
+    },
+    {
+      "path": "data/aacp-own-v1/oe08.observation_vantage.json",
+      "sha256": "41d2ec844ee20b911859139a5644961f75502dd5911e27f2fa750866a177fc2c"
+    },
+    {
+      "path": "data/suites.json",
+      "sha256": "2b10a458b392aa1f4f79d29234f1732169118d70537e30a83619590cb77c8b91"
+    }
+  ],
+  "package_digest": "sha256:b03880b31ee48bdce41d71264778406093a35b028295b13a2bb98875fb17136e"
+}

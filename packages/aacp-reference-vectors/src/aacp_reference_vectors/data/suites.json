@@ -1,0 +1,7 @@
+[
+  {
+    "suite": "aacp-own-v1",
+    "cases": 38,
+    "derived_from": "aacp-reference-vectors-v1 (MANIFEST sha256 23434533345cee99d7be63dcf02f6a93c3dd7d3f33e18a9b3673471cb322a7d4); that suite's digest does not apply"
+  }
+]

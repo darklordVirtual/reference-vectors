@@ -1,0 +1,58 @@
+[
+  {
+    "suite": "signature/v1",
+    "cases": 15,
+    "pin": "sha256:421816d5",
+    "lifecycle": "frozen",
+    "source_path": "vectors/v1"
+  },
+  {
+    "suite": "signature/v2",
+    "cases": 18,
+    "pin": "sha256:c75a9648",
+    "lifecycle": "frozen",
+    "source_path": "vectors/v2"
+  },
+  {
+    "suite": "signature/v3",
+    "cases": 6,
+    "pin": "sha256:dba23617",
+    "lifecycle": "frozen",
+    "source_path": "vectors/v3"
+  },
+  {
+    "suite": "interop/runtime-surface-e7-v0.1",
+    "cases": 5,
+    "pin": "sha256:01dfdb7885bdbb18c025bc013edc28b482b0631ae282aca877bd0953b865e4bf",
+    "lifecycle": "manifest: EXTERNAL_RUN_PENDING; register: EXTERNALLY_VERIFIED (#824)",
+    "source_path": "artifacts/interop/runtime-surface-e7-v0.1"
+  },
+  {
+    "suite": "interop/effect-evidence-v1",
+    "cases": 12,
+    "pin": "sha256:26c437c65a5c3890a0672845dd9e1e54b03c38ae5f05a6fbe7131402b952034c",
+    "lifecycle": "REPRODUCED",
+    "source_path": "artifacts/interop/effect-evidence-v1"
+  },
+  {
+    "suite": "interop/exact-call-binding-v1",
+    "cases": 15,
+    "pin": "sha256:48dd143c4e4f50d69063df8e2a2993a5d240a50d81dc4330b225015ea432c77c",
+    "lifecycle": "REPRODUCED",
+    "source_path": "artifacts/interop/exact-call-binding-v1"
+  },
+  {
+    "suite": "interop/fresh-authority-v1",
+    "cases": 14,
+    "pin": "sha256:234c57d0ed79b0cd87e702b2efbc52e99af1c619bd7fed2aef7be5c14964b691",
+    "lifecycle": "REPRODUCED",
+    "source_path": "artifacts/interop/fresh-authority-v1"
+  },
+  {
+    "suite": "canonical-json/v1",
+    "cases": 15,
+    "pin": "699dae0da92830e22e564651483f52704bb571f2cbd9af5c45c9afae62172c82",
+    "lifecycle": "frozen",
+    "source_path": "tests/golden/canonical_json_vectors_v1.json"
+  }
+]
