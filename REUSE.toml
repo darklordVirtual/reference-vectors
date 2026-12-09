@@ -1,7 +1,19 @@
 version = 1
+
 [[annotations]]
-path = "**"
-precedence = "aggregate"
+path = ["README.md", "SECURITY.md", "CITATION.cff", "REUSE.toml", ".gitignore", ".github/**", "tools/**", "packages/aacp-reference-vectors/**"]
+precedence = "override"
 SPDX-FileCopyrightText = "2026 Stian Skogbrott"
 SPDX-License-Identifier = "Apache-2.0"
-# packages/remora-research-vectors/**  is BUSL-1.1; packages/adc-reference-vectors/** is MIT (annotate per directory before release)
+
+[[annotations]]
+path = "packages/adc-reference-vectors/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Stian Skogbrott"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "packages/remora-research-vectors/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Stian Skogbrott"
+SPDX-License-Identifier = "BUSL-1.1"
