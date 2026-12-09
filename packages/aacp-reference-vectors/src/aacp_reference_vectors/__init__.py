@@ -9,7 +9,7 @@ from importlib import resources
 from pathlib import Path
 from typing import Any
 
-__all__ = ["list_suites", "load", "path", "verify", "export"]
+__all__ = ["export", "list_suites", "load", "path", "verify"]
 __version__ = "0.1.0"
 
 
