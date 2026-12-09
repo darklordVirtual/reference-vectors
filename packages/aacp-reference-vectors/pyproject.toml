@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aacp-reference-vectors"
-version = "0.1.1"
+version = "0.1.2"
 description = "Specification-derived reference vectors for AACP lab canonical JSON, strict JSON reading, forbidden aggregate keys, observation vantage and A-G coverage."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -26,7 +26,7 @@ dependencies = []
 [project.urls]
 Source = "https://github.com/darklordVirtual/reference-vectors"
 Upstream = "https://github.com/darklordVirtual/agent-authority-conformance"
-Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/aacp-reference-vectors-v0.1.1/packages/aacp-reference-vectors/provenance/PROVENANCE.md"
+Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/aacp-reference-vectors-v0.1.2/packages/aacp-reference-vectors/provenance/PROVENANCE.md"
 Changelog = "https://github.com/darklordVirtual/reference-vectors/blob/main/packages/aacp-reference-vectors/CHANGELOG.md"
 
 [project.scripts]

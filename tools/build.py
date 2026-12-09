@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic builder for the three vector packages. Usage: build.py [--check] [--src DIR]
 Sources must be checked out at the pinned commits (HEAD is verified). Never imports code under test."""
-import argparse, hashlib, json, subprocess, sys
+import argparse, hashlib, json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -133,9 +133,11 @@ def main():
             "Co-Authored-By trailers in source history are listed unchanged; see REMORA docs/AI_USE.md.\n\n| path | vector | sha256 | origin path | AI trailers |\n|---|---|---|---|---|\n" + rows + "\n").encode()
         files[pre + f"src/{M}/data/suites.json"] = (json.dumps(suites[P], indent=2) + "\n").encode()
         datafiles = sorted(k for k in files if k.startswith(pre + f"src/{M}/data/") and not k.endswith("MANIFEST.json"))
-        man = {"package": P, "version": "0.1.0", "license": lic, "files": [{"path": k[len(pre + f"src/{M}/"):], "sha256": sha(files[k])} for k in datafiles]}
+        ver = re.search(r'^version = "([^"]+)"', (ROOT / pre / "pyproject.toml").read_text(), re.M).group(1)
+        man = {"package": P, "version": ver, "license": lic, "files": [{"path": k[len(pre + f"src/{M}/"):], "sha256": sha(files[k])} for k in datafiles]}
         man["package_digest"] = "sha256:" + sha("\n".join(f"{f['sha256']}  {f['path']}" for f in man["files"]).encode())
         files[pre + f"src/{M}/data/MANIFEST.json"] = (json.dumps(man, indent=2) + "\n").encode()
+        files[pre + f"src/{M}/_pin.py"] = (f"# SPDX-License-Identifier: {lic}\n# Written by tools/build.py: the package_digest of data/MANIFEST.json, pinned in code so verify() is not anchored only in the data it checks.\nPACKAGE_DIGEST = \"{man['package_digest']}\"\n").encode()
         allf = sorted(k for k in files if k.startswith(pre + f"src/{M}/data/") and not k.endswith("SHA256SUMS"))
         files[pre + f"src/{M}/data/SHA256SUMS"] = "".join(f"{sha(files[k])}  {k[len(pre + f'src/{M}/data/'):]}\n" for k in allf).encode()
 

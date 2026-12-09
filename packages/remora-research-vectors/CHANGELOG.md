@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2
+
+Vectors unchanged (same `package_digest`).
+
+- `verify()` now checks the data against `PACKAGE_DIGEST`, pinned in code, so a MANIFEST.json rewritten to match changed data no longer passes. It also checks SHA256SUMS and refuses files in `data/` that no manifest lists.
+- `MANIFEST.json` carries the package version (0.1.1 shipped `"version": "0.1.0"`).
+- CLI: `--help` exits 0, `verify` and `export` report failures in one line with exit code 1 instead of a traceback, and `python -m remora_research_vectors` works.
+
 ## 0.1.1
 
 Documentation only; vectors unchanged. The README verify command now works in an installed package, and the licence text appears once.
