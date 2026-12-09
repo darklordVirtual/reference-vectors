@@ -38,3 +38,7 @@ The suite `aacp-own-v1` is derived and filtered from `aacp-reference-vectors-v1`
 ## Versioning
 
 Frozen suites never change; a change is a new suite version.
+
+## License terms
+
+Apache License 2.0 (SPDX `Apache-2.0`), full text in `LICENSE`, shipped unchanged in the package. You may use, copy, modify and redistribute the vectors, including commercially, under the terms of that licence. Copyright (c) 2026 Stian Skogbrott. The package is provided as is, without warranty.

@@ -41,3 +41,7 @@ MIT applies because `docs/reference/LICENSE` in the source repository licenses e
 ## Versioning
 
 Frozen suites never change; a change is a new suite version.
+
+## License terms
+
+MIT (SPDX `MIT`), full text in `LICENSE`, shipped unchanged in the package. The licence covers exactly the four interface files named at the top of `LICENSE`; they may be implemented, copied into your own tests and shipped with your own work. Copyright (c) 2026 Stian Skogbrott. The package is provided as is, without warranty.

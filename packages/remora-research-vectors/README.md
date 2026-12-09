@@ -42,7 +42,15 @@ Sole copyright holder: Stian Skogbrott. License BUSL-1.1. Bytes are unchanged fr
 
 ## License terms
 
-BUSL-1.1 (Licensor: Stian Skogbrott). The Additional Use Grant and the Change License are in `LICENSE` and `NOTICE`, shipped unchanged inside the package. Commercial licensing: support@luftfiber.no.
+This package is **source-available, not open source**. It is licensed under the Business Source License 1.1 (SPDX `BUSL-1.1`), Licensor Stian Skogbrott. The full terms are in `LICENSE` and `NOTICE`, shipped unchanged in the package.
+
+- **Always allowed:** copying, modifying, redistributing and non-production use. This includes running the vectors in tests, CI, evaluation and demonstrations.
+- **Additional Use Grant:** production use without a commercial licence is limited to personal non-commercial use, non-commercial teaching and academic research, independent good-faith security research, internal use by non-profit community organisations, Research Use (studying, benchmarking, reproducing or falsifying REMORA and publishing the results) and 90-day shadow-mode research evaluation. Publishing results, favourable or not, never needs permission.
+- **Not covered by the grant:** production use by or for a for-profit organisation, paid consulting, paid products, SaaS or hosted offerings, commercial redistribution, and providing substantially similar REMORA functionality to third parties. These need a separate REMORA Commercial License: support@luftfiber.no.
+- **Change Date and Change License:** on 2030-07-25, or the fourth anniversary of the first public distribution of a version, whichever comes first, that version becomes available under GNU General Public License version 2.0 or later.
+- **Third-party material:** `NOTICE` refers to `legal/THIRD_PARTY_NOTICES.md` and `legal/TRADEMARKS.md`. Those files are in the upstream REMORA repository (https://github.com/darklordVirtual/REMORA-research), not in this package. REMORA names and logos are not licensed for product branding.
+
+This summary does not replace `LICENSE`; where they differ, `LICENSE` governs. Copyright (c) 2026 Stian Skogbrott.
 
 ## Versioning
 
