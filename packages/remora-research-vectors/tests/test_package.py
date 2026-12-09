@@ -129,3 +129,23 @@ def test_python_m():
 
     r = subprocess.run([sys.executable, "-m", "remora_research_vectors", "verify"], check=False, capture_output=True, text=True)
     assert r.returncode == 0 and r.stdout.strip() == "ok"
+
+
+def test_cli_export_failure_is_one_line(tmp_path, capsys):
+    from remora_research_vectors import cli
+
+    blocker = tmp_path / "file"
+    blocker.write_text("x")
+    assert cli.main(["export", str(blocker / "sub")]) == 1
+    err = capsys.readouterr().err
+    assert "cannot export to" in err and "Traceback" not in err and err.count("\n") == 1
+
+
+def test_cli_export_failure_subprocess(tmp_path):
+    import subprocess
+    import sys
+
+    blocker = tmp_path / "file"
+    blocker.write_text("x")
+    r = subprocess.run([sys.executable, "-m", "remora_research_vectors", "export", str(blocker / "sub")], check=False, capture_output=True, text=True)
+    assert r.returncode == 1 and "Traceback" not in r.stderr and len(r.stderr.strip().splitlines()) == 1

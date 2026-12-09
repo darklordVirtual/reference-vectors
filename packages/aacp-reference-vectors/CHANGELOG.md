@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+
+Vectors unchanged (same `package_digest`).
+
+- CLI: `export` now reports every failure to write (unwritable or missing parent directory, a file in the way) in one line with exit code 1. 0.1.2 did this only when the target already existed and printed a traceback for other errors, although its notes said otherwise.
+
 ## 0.1.2
 
 Vectors unchanged (same `package_digest`).

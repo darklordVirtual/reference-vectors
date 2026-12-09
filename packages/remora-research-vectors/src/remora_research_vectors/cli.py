@@ -27,6 +27,9 @@ def main(argv: list[str] | None = None) -> int:
         except FileExistsError:
             print(f"remora-research-vectors: {a[1]} already exists; choose a new directory", file=sys.stderr)
             return 1
+        except OSError as e:
+            print(f"remora-research-vectors: cannot export to {a[1]}: {e.strerror or e}", file=sys.stderr)
+            return 1
     else:
         print(USAGE, file=sys.stderr)
         return 2
