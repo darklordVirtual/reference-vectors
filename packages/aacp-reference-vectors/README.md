@@ -9,7 +9,7 @@ For: Authors of independent AACP implementations who need conformance vectors.
 ```
 pip install aacp-reference-vectors
 aacp-reference-vectors verify
-cd src/aacp_reference_vectors/data && sha256sum -c SHA256SUMS   # without Python
+cd "$(python -c 'import importlib.resources as r, aacp_reference_vectors; print(r.files(aacp_reference_vectors) / "data")')" && sha256sum -c SHA256SUMS   # without Python, in any install (macOS: shasum -a 256 -c SHA256SUMS)
 ```
 
 ## Suites (source commit `434e547b3d666bd485faa4323fdfa8963070e7b4`)
@@ -35,10 +35,8 @@ Sole copyright holder: Stian Skogbrott. License Apache-2.0. Bytes are unchanged 
 
 The suite `aacp-own-v1` is derived and filtered from `aacp-reference-vectors-v1`. Each vector object is unchanged; the AACP v1 suite digest does not apply.
 
+Apache License 2.0 (SPDX `Apache-2.0`), full text in `LICENSE`, shipped unchanged in the package. You may use, copy, modify and redistribute the vectors, including commercially, under the terms of that licence. Copyright (c) 2026 Stian Skogbrott. The package is provided as is, without warranty.
+
 ## Versioning
 
 Frozen suites never change; a change is a new suite version.
-
-## License terms
-
-Apache License 2.0 (SPDX `Apache-2.0`), full text in `LICENSE`, shipped unchanged in the package. You may use, copy, modify and redistribute the vectors, including commercially, under the terms of that licence. Copyright (c) 2026 Stian Skogbrott. The package is provided as is, without warranty.

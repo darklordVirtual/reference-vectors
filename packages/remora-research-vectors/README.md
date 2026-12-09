@@ -9,7 +9,7 @@ For: Implementers of verifiers in any language who need to check that they read 
 ```
 pip install remora-research-vectors
 remora-research-vectors verify
-cd src/remora_research_vectors/data && sha256sum -c SHA256SUMS   # without Python
+cd "$(python -c 'import importlib.resources as r, remora_research_vectors; print(r.files(remora_research_vectors) / "data")')" && sha256sum -c SHA256SUMS   # without Python, in any install (macOS: shasum -a 256 -c SHA256SUMS)
 ```
 
 ## Suites (source commit `8b4fd712e66341eae5c0aa1a4fc23c36159266ac`)
@@ -39,8 +39,6 @@ Agreement with a vector establishes only that an implementation gives the same v
 ## Origin and license
 
 Sole copyright holder: Stian Skogbrott. License BUSL-1.1. Bytes are unchanged from the pinned source (https://github.com/darklordVirtual/REMORA-research). See `provenance/PROVENANCE.md`. AI assistance is recorded as Co-Authored-By trailers present in source history (REMORA `docs/AI_USE.md`).
-
-## License terms
 
 This package is **source-available, not open source**. It is licensed under the Business Source License 1.1 (SPDX `BUSL-1.1`), Licensor Stian Skogbrott. The full terms are in `LICENSE` and `NOTICE`, shipped unchanged in the package.
 
