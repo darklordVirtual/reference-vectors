@@ -2,7 +2,7 @@
 
 ## 0.1.4 (unreleased)
 
-Metadata and citation only; frozen vector bytes and package_digest unchanged. Include package-specific citation, ORCID, upstream project DOI and per-file provenance in both wheel and sdist.
+Metadata, citation and source licence-scope correction; frozen vector bytes and package_digest unchanged. Distribution declares MIT AND BUSL-1.1, with both original licence texts. No new licence grant. Include package-specific citation, ORCID, upstream project DOI and per-file provenance in both wheel and sdist.
 
 ## 0.1.3
 
