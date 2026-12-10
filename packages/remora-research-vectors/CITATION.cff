@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this exact vector package version and its pinned REMORA source."
+title: "remora-research-vectors"
+type: software
+authors:
+  - family-names: Skogbrott
+    given-names: Stian
+    orcid: "https://orcid.org/0009-0007-0632-0100"
+version: "0.1.4"
+license: BUSL-1.1
+repository-code: "https://github.com/darklordVirtual/reference-vectors"
+url: "https://pypi.org/project/remora-research-vectors/0.1.4/"
+references:
+  - type: software
+    title: "REMORA: Governed Execution Assurance for Tool-Using AI Agents"
+    authors:
+      - family-names: Skogbrott
+        given-names: Stian
+        orcid: "https://orcid.org/0009-0007-0632-0100"
+    doi: "10.5281/zenodo.24954853"
+    repository-code: "https://github.com/darklordVirtual/REMORA-research"
+    url: "https://github.com/darklordVirtual/REMORA-research/tree/8b4fd712e66341eae5c0aa1a4fc23c36159266ac"
+    notes: "Upstream project DOI (all versions), not a DOI for this vector package. The linked commit identifies the exact source of the packaged vectors."
