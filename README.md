@@ -16,4 +16,4 @@ Check out the three pinned sources (see tools/build.py) with full histories at t
 
 ## Citation and archiving
 
-Follow [FORCE11 software citation principles](https://doi.org/10.7717/peerj-cs.86). Use the package's CITATION.cff, not just this repository. Upstream project DOIs identify upstream projects, not these distribution artifacts. See [archive and DOI procedure](ARCHIVING.md) for DOI verification, mixed-license handling and release gates. No independent reference-vectors DOI has yet been verified.
+Follow [FORCE11 software citation principles](https://doi.org/10.7717/peerj-cs.86). Use the package's CITATION.cff, not just this repository. Upstream project DOIs identify upstream projects, not these distribution artifacts. See [archive and DOI procedure](ARCHIVING.md) for DOI verification, mixed-license handling and release gates. No independent reference-vectors DOI has yet been verified. The [Zenodo deposit plan](zenodo/deposit-plan.json) records the intended metadata and explicitly leaves unissued identifiers unset.
