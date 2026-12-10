@@ -12,7 +12,7 @@ from typing import Any
 from ._pin import PACKAGE_DIGEST
 
 __all__ = ["PACKAGE_DIGEST", "export", "list_suites", "load", "path", "verify"]
-__version__ = "0.1.3"
+__version__ = "0.1.4"
 
 # Files in data/ that are not listed in MANIFEST.json: the manifest itself and SHA256SUMS (which covers the manifest).
 _UNLISTED = frozenset({"MANIFEST.json", "SHA256SUMS"})
