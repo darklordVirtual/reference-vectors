@@ -34,11 +34,13 @@ Agreement shows the implementation answers these cases as ADC does. It does not 
 
 ## Origin and license
 
-Sole copyright holder: Stian Skogbrott. License MIT. Bytes are unchanged from the pinned source (https://github.com/agentic-datacenter/agentic-datacenter). See `provenance/PROVENANCE.md`. No Co-Authored-By trailers exist in the source history of these files, so none are recorded; see REMORA `docs/AI_USE.md` for the AI-use policy.
+Copyright (c) 2026 Stian Skogbrott. This distribution contains separately licensed material. SPDX distribution expression: **MIT AND BUSL-1.1**.
 
-MIT applies because `docs/reference/LICENSE` in the source repository licenses exactly these four files.
+- The two mandate vector files are covered by the explicit MIT exception at the pinned upstream `docs/reference/LICENSE` (shipped as `LICENSE`). The newly written package wrapper is MIT under this repository's REUSE mapping.
+- `action-authorization-vectors.json` and `canonical-vectors.json` are not named in that MIT exception. Preserve the upstream ADC BUSL-1.1 terms for these two files; the complete upstream licence is shipped as `LICENSE-ADC-BUSL`. That licence has no Additional Use Grant; development, testing, evaluation, demonstration and research use are non-production uses. Other use requires a commercial licence where not otherwise granted. Contact support@luftfiber.no.
+- The original upstream vector bytes and source pin are unchanged. Do not interpret the MIT exception as a grant covering the entire distribution. See the per-file provenance and both licence files.
 
-MIT (SPDX `MIT`), full text in `LICENSE`, shipped unchanged in the package. The licence covers exactly the four interface files named at the top of `LICENSE`; they may be implemented, copied into your own tests and shipped with your own work. Copyright (c) 2026 Stian Skogbrott. The package is provided as is, without warranty.
+The previous 0.1.3 MIT-only distribution metadata did not distinguish these two source licence scopes. This correction preserves the source licence terms, rather than granting new rights or determining the legal effect of an earlier release.
 
 ## Citation and provenance
 
