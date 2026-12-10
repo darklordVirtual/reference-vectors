@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this exact vector package version and its pinned upstream source."
+title: "adc-reference-vectors"
+type: software
+authors:
+  - family-names: Skogbrott
+    given-names: Stian
+    orcid: "https://orcid.org/0009-0007-0632-0100"
+version: "0.1.4"
+abstract: "Mixed-license distribution: MIT for the two mandate suites and wrapper, BUSL-1.1 for the action-authorization and canonical-json vectors. See the shipped licence texts and per-file provenance."
+repository-code: "https://github.com/darklordVirtual/reference-vectors"
+url: "https://pypi.org/project/adc-reference-vectors/0.1.4/"
+references:
+  - type: software
+    title: "Agentic-Datacenter: a benchmark for governed autonomous operations"
+    authors:
+      - family-names: Skogbrott
+        given-names: Stian
+        orcid: "https://orcid.org/0009-0007-0632-0100"
+    doi: "10.5281/zenodo.24954553"
+    repository-code: "https://github.com/agentic-datacenter/agentic-datacenter"
+    url: "https://github.com/agentic-datacenter/agentic-datacenter/tree/37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18"
+    notes: "Upstream project DOI, not a package-specific DOI. The linked commit identifies the exact vector source."

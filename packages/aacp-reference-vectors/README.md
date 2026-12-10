@@ -37,6 +37,10 @@ The suite `aacp-own-v1` is derived and filtered from `aacp-reference-vectors-v1`
 
 Apache License 2.0 (SPDX `Apache-2.0`), full text in `LICENSE`, shipped unchanged in the package. You may use, copy, modify and redistribute the vectors, including commercially, under the terms of that licence. Copyright (c) 2026 Stian Skogbrott. The package is provided as is, without warranty.
 
+## Citation and provenance
+
+Please cite Stian Skogbrott (ORCID https://orcid.org/0009-0007-0632-0100), *aacp-reference-vectors*, version 0.1.4. Use the included CITATION.cff and record the exact suite, fixture identifiers, package digest, upstream commit and file SHA-256. The upstream project DOI is https://doi.org/10.5281/zenodo.24954774; it is not a DOI for this package or its exact pinned source. The pinned source is https://github.com/darklordVirtual/agent-authority-conformance/tree/434e547b3d666bd485faa4323fdfa8963070e7b4. Both wheel and sdist include the per-file provenance and citation records. Follow FORCE11 software citation principles (https://doi.org/10.7717/peerj-cs.86).
+
 ## Versioning
 
 Frozen suites never change; a change is a new suite version.

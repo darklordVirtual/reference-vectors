@@ -1,0 +1,113 @@
+{
+  "format": "reference-vectors-zenodo-deposit-plan-v1",
+  "status": "draft-plan-not-a-zenodo-api-payload",
+  "creator": {
+    "name": "Skogbrott, Stian",
+    "orcid": "0009-0007-0632-0100"
+  },
+  "resource_type": "software",
+  "repository": {
+    "title": "Reference Vectors for Governed Agent Execution: REMORA, AACP and Agentic-Datacenter",
+    "url": "https://github.com/darklordVirtual/reference-vectors",
+    "license_scope": "Apache-2.0 AND MIT AND BUSL-1.1 (file-level scopes, not alternative licences)",
+    "license_map": "LICENSING.md",
+    "concept_doi": null,
+    "version_doi": null,
+    "archive_commit": null,
+    "description": "Frozen conformance reference vectors for governed agent execution, with per-file source provenance, independent package versions and licence boundaries. The archive has mixed licensing; the included licence map and original terms control each file. No new rights are granted by archival.",
+    "keywords": [
+      "AI governance",
+      "conformance",
+      "research software",
+      "agent authority",
+      "reference vectors",
+      "reproducibility"
+    ],
+    "upstream_related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.24954853",
+        "relation": "isDerivedFrom",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.24954774",
+        "relation": "isDerivedFrom",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.24954553",
+        "relation": "isDerivedFrom",
+        "scheme": "doi"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "title": "remora-research-vectors",
+      "proposed_version": "0.1.4",
+      "license_expression": "BUSL-1.1",
+      "upstream_doi": "10.5281/zenodo.24954853",
+      "source_commit": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "upstream_url": "https://github.com/darklordVirtual/REMORA-research",
+      "release_tag": "remora-research-vectors-v0.1.4",
+      "pypi_url": "https://pypi.org/project/remora-research-vectors/0.1.4/",
+      "concept_doi": null,
+      "version_doi": null,
+      "archive_sha256": null,
+      "files_to_archive": [
+        "wheel",
+        "sdist",
+        "SHA256SUMS",
+        "CITATION.cff",
+        "provenance.json",
+        "PROVENANCE.md",
+        "all applicable licence texts"
+      ]
+    },
+    {
+      "title": "aacp-reference-vectors",
+      "proposed_version": "0.1.4",
+      "license_expression": "Apache-2.0",
+      "upstream_doi": "10.5281/zenodo.24954774",
+      "source_commit": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "upstream_url": "https://github.com/darklordVirtual/agent-authority-conformance",
+      "release_tag": "aacp-reference-vectors-v0.1.4",
+      "pypi_url": "https://pypi.org/project/aacp-reference-vectors/0.1.4/",
+      "concept_doi": null,
+      "version_doi": null,
+      "archive_sha256": null,
+      "files_to_archive": [
+        "wheel",
+        "sdist",
+        "SHA256SUMS",
+        "CITATION.cff",
+        "provenance.json",
+        "PROVENANCE.md",
+        "all applicable licence texts"
+      ]
+    },
+    {
+      "title": "adc-reference-vectors",
+      "proposed_version": "0.1.4",
+      "license_expression": "MIT AND BUSL-1.1",
+      "upstream_doi": "10.5281/zenodo.24954553",
+      "source_commit": "37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18",
+      "upstream_url": "https://github.com/agentic-datacenter/agentic-datacenter",
+      "release_tag": "adc-reference-vectors-v0.1.4",
+      "pypi_url": "https://pypi.org/project/adc-reference-vectors/0.1.4/",
+      "concept_doi": null,
+      "version_doi": null,
+      "archive_sha256": null,
+      "files_to_archive": [
+        "wheel",
+        "sdist",
+        "SHA256SUMS",
+        "CITATION.cff",
+        "provenance.json",
+        "PROVENANCE.md",
+        "all applicable licence texts"
+      ]
+    }
+  ],
+  "publication_gate": "Require green source reproduction and distribution tests, maintainer approval of licensing scopes and disclosure, verified DOI/ORCID records, and preview of actual Zenodo licence metadata. Never upload tokens or secrets."
+}

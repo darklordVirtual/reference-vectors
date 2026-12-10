@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.4 (unreleased)
+
+Metadata and citation only; frozen vector bytes and package_digest unchanged.
+
+- Add package-specific CITATION.cff, ORCID and explicitly labelled upstream project DOI.
+- Include per-file provenance and citation in wheel and sdist.
+- Clarify source versus archive versus package version and redistribution terms.
+- Validate built distribution metadata, notices, citation and provenance in CI.
+
 ## 0.1.3
 
 Vectors unchanged (same `package_digest`).

@@ -9,10 +9,28 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "${{ matrix.python }}"}
-      - run: pip install build twine pytest ruff mypy reuse
-      - run: python tools/build.py --check --src ..  # needs pinned sources checked out beside the repo (see README)
-        continue-on-error: true
+      - run: pip install build twine pytest ruff mypy reuse cffconvert
       - run: ruff check packages && mypy --strict packages/${{ matrix.pkg }}/src
       - run: pip install packages/${{ matrix.pkg }} && pytest packages/${{ matrix.pkg }}/tests
       - run: cd packages/${{ matrix.pkg }} && python -m build && twine check --strict dist/*
+      - run: python tools/check_distribution.py packages/${{ matrix.pkg }}/dist
+      - run: cffconvert --validate -i packages/${{ matrix.pkg }}/CITATION.cff
+      - run: cffconvert --validate -i CITATION.cff
       - run: reuse lint
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Fetch exact pinned source history
+        run: |
+          src="$RUNNER_TEMP/reference-sources"
+          mkdir -p "$src/remora"
+          git clone --no-checkout https://github.com/darklordVirtual/REMORA-research "$src/remora/repo"
+          git -C "$src/remora/repo" checkout --detach 8b4fd712e66341eae5c0aa1a4fc23c36159266ac
+          git clone --no-checkout https://github.com/darklordVirtual/agent-authority-conformance "$src/aacp"
+          git -C "$src/aacp" checkout --detach 434e547b3d666bd485faa4323fdfa8963070e7b4
+          git clone --no-checkout https://github.com/agentic-datacenter/agentic-datacenter "$src/adc"
+          git -C "$src/adc" checkout --detach 37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18
+          python tools/build.py --check --src "$src"

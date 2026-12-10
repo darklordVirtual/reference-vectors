@@ -50,6 +50,19 @@ This package is **source-available, not open source**. It is licensed under the 
 
 This summary does not replace `LICENSE`; where they differ, `LICENSE` governs. Copyright (c) 2026 Stian Skogbrott.
 
+## Citation and redistribution
+
+Please cite Stian Skogbrott, *remora-research-vectors*, version 0.1.4, using the package-specific `CITATION.cff` included in both distributions. Author ORCID: https://orcid.org/0009-0007-0632-0100.
+
+- Upstream REMORA project (all versions): https://doi.org/10.5281/zenodo.24954853 (upstream project DOI, not a DOI assigned to this package).
+- Upstream archived snapshot: https://doi.org/10.5281/zenodo.24954854 (2026-12-07 archive, not the package's exact source commit).
+- Exact vector source: https://github.com/darklordVirtual/REMORA-research/tree/8b4fd712e66341eae5c0aa1a4fc23c36159266ac.
+- Exact package release: https://github.com/darklordVirtual/reference-vectors/tree/remora-research-vectors-v0.1.4/packages/remora-research-vectors.
+
+For reproducibility, record the package version, package digest, suite and fixture identifiers, upstream commit and file SHA-256 values. Both wheel and sdist carry human-readable and machine-readable per-file provenance. These practices implement REMORA's scholarly citation guidance (https://github.com/darklordVirtual/REMORA-research/blob/master/provenance/README.md#scholarly-citation-and-evidence), informed by FORCE11 (https://doi.org/10.7717/peerj-cs.86). The upstream DOI identifiers are recorded in the source project's citation metadata; they are not package-specific DOI registrations.
+
+Redistributed REMORA material remains subject to BUSL-1.1, including the Additional Use Grant, and must retain the applicable licence and attribution. Distribution under an unrelated permissive licence does not change these terms. Non-production research and evaluation are permitted as stated in LICENSE; other uses require a commercial licence only where not granted by the licence. For inquiries: support@luftfiber.no.
+
 ## Versioning
 
 Frozen suites never change; a change is a new suite version.

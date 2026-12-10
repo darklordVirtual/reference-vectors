@@ -1,7 +1,7 @@
 version = 1
 
 [[annotations]]
-path = ["README.md", "SECURITY.md", "CITATION.cff", "REUSE.toml", ".gitignore", ".github/**", "tools/**", "packages/aacp-reference-vectors/**"]
+path = ["README.md", "LICENSING.md", "ARCHIVING.md", "zenodo/**", "SECURITY.md", "CITATION.cff", "REUSE.toml", ".gitignore", ".github/**", "tools/**", "packages/aacp-reference-vectors/**"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Stian Skogbrott"
 SPDX-License-Identifier = "Apache-2.0"
@@ -11,6 +11,12 @@ path = "packages/adc-reference-vectors/**"
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Stian Skogbrott"
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["packages/adc-reference-vectors/src/adc_reference_vectors/data/action-authorization/**", "packages/adc-reference-vectors/src/adc_reference_vectors/data/canonical-json/**", "packages/adc-reference-vectors/LICENSE-ADC-BUSL"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Stian Skogbrott"
+SPDX-License-Identifier = "BUSL-1.1"
 
 [[annotations]]
 path = "packages/remora-research-vectors/**"

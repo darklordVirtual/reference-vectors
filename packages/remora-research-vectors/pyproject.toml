@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "remora-research-vectors"
-version = "0.1.3"
+version = "0.1.4"
 description = "Frozen, digest-pinned test vectors for REMORA signed authority, execution leases, audit chains and effect evidence."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -26,8 +26,13 @@ dependencies = []
 [project.urls]
 Source = "https://github.com/darklordVirtual/reference-vectors"
 Upstream = "https://github.com/darklordVirtual/REMORA-research"
-Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/remora-research-vectors-v0.1.3/packages/remora-research-vectors/provenance/PROVENANCE.md"
+Provenance = "https://github.com/darklordVirtual/reference-vectors/blob/remora-research-vectors-v0.1.4/packages/remora-research-vectors/provenance/PROVENANCE.md"
 Changelog = "https://github.com/darklordVirtual/reference-vectors/blob/main/packages/remora-research-vectors/CHANGELOG.md"
+
+"Upstream project DOI" = "https://doi.org/10.5281/zenodo.24954853"
+"Author ORCID" = "https://orcid.org/0009-0007-0632-0100"
+Citation = "https://github.com/darklordVirtual/reference-vectors/blob/remora-research-vectors-v0.1.4/packages/remora-research-vectors/CITATION.cff"
+License = "https://github.com/darklordVirtual/REMORA-research/blob/8b4fd712e66341eae5c0aa1a4fc23c36159266ac/LICENSE"
 
 [project.scripts]
 remora-research-vectors = "remora_research_vectors.cli:main"
@@ -35,5 +40,10 @@ remora-research-vectors = "remora_research_vectors.cli:main"
 [tool.hatch.build.targets.wheel]
 packages = ["src/remora_research_vectors"]
 
+[tool.hatch.build.targets.wheel.force-include]
+"CITATION.cff" = "remora_research_vectors/CITATION.cff"
+"provenance/PROVENANCE.md" = "remora_research_vectors/provenance/PROVENANCE.md"
+"provenance/provenance.json" = "remora_research_vectors/provenance/provenance.json"
+
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "provenance", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE"]
+include = ["src", "tests", "provenance", "README.md", "CHANGELOG.md", "LICENSE", "NOTICE", "CITATION.cff"]

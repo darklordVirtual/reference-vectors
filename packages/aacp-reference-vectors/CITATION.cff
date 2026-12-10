@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this exact vector package version and its pinned upstream source."
+title: "aacp-reference-vectors"
+type: software
+authors:
+  - family-names: Skogbrott
+    given-names: Stian
+    orcid: "https://orcid.org/0009-0007-0632-0100"
+version: "0.1.4"
+license: Apache-2.0
+repository-code: "https://github.com/darklordVirtual/reference-vectors"
+url: "https://pypi.org/project/aacp-reference-vectors/0.1.4/"
+references:
+  - type: software
+    title: "Agent Authority Conformance Profiles (AACP)"
+    authors:
+      - family-names: Skogbrott
+        given-names: Stian
+        orcid: "https://orcid.org/0009-0007-0632-0100"
+    doi: "10.5281/zenodo.24954774"
+    repository-code: "https://github.com/darklordVirtual/agent-authority-conformance"
+    url: "https://github.com/darklordVirtual/agent-authority-conformance/tree/434e547b3d666bd485faa4323fdfa8963070e7b4"
+    notes: "Upstream project DOI, not a package-specific DOI. The linked commit identifies the exact vector source."
