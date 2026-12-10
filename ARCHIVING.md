@@ -2,6 +2,12 @@
 
 The reference-vectors repository is a mixed-license monorepo. Its packages have independent release tags and version histories.
 
+## Repository discovery and connection
+
+The repository is public and the owner has admin access (verified 2026-12-10). The repository does not need a metadata file to appear in the GitHub integration list. On 2026-12-01 Zenodo announced a change to GitHub permissions and may require reauthorization: https://blog.zenodo.org/2026/12/01/2026-12-01-gitlab/. On https://zenodo.org/account/settings/github/ reauthorize if prompted, choose Sync now and refresh. Check the linked GitHub account is darklordVirtual. If the repository is still absent, contact Zenodo support with the public repo URL; do not create a webhook manually or expose tokens.
+
+Do not turn on automatic ingestion for this mixed-license monorepo until Zenodo confirms the archive's exact license scope can be represented. The legacy .zenodo.json license field accepts a single controlled-vocabulary license, not a mixed file-level map: https://developers.zenodo.org/#representation. Do not select a permissive fallback or use an unsupported SPDX expression. Zenodo's manual deposit UI supports multiple and custom licenses: https://help.zenodo.org/docs/deposit/describe-records/licenses/. The prepared [deposit plan](zenodo/deposit-plan.json) is a human-reviewed input record, not an API payload or an active .zenodo.json. It contains the creator ORCID, titles, related upstream identifiers, pinned revisions, scope and pending DOI fields. Use it to fill the deposit form without guessing identifiers.
+
 ## DOI plan
 
 1. Validate the package-specific CITATION.cff files and the repository citation file. Verify the author ORCID and all upstream DOI records against Zenodo/DataCite. The upstream DOIs are not distribution-specific.
