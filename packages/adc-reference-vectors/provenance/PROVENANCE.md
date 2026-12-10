@@ -1,6 +1,6 @@
 # Provenance: adc-reference-vectors
 
-Sole copyright holder: Stian Skogbrott. License: MIT. All bytes unchanged from the pinned sources (AACP suite is filtered; vector objects unchanged). Source commit: 37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18.
+Sole copyright holder: Stian Skogbrott. License: MIT AND BUSL-1.1. All bytes unchanged from the pinned sources (AACP suite is filtered; vector objects unchanged). Source commit: 37feb2eab9be2d0f3a062b7fe9fc8e6129dbba18.
 Co-Authored-By trailers in source history are listed unchanged; see REMORA docs/AI_USE.md.
 
 | path | vector | sha256 | origin path | AI trailers |
