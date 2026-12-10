@@ -89,13 +89,14 @@ def main():
     A = repos["adc"]; P = "adc-reference-vectors"; M = "adc_reference_vectors"
     lic = (A / "docs/reference/LICENSE").read_bytes()
     files[f"packages/{P}/LICENSE"] = lic; files[f"packages/{P}/src/{M}/data/LICENSE"] = lic
+    files[f"packages/{P}/LICENSE-ADC-BUSL"] = (A / "LICENSE").read_bytes()
     for suite, fn, h, n in ADC:
         data = (A / "docs/reference" / fn).read_bytes(); assert sha(data) == h, fn
         dest = f"src/{M}/data/{suite}/{fn}"; files[f"packages/{P}/{dest}"] = data
         rel_src = f"docs/reference/{fn}"
         prov[P].append({"path": dest.replace(f"src/{M}/", ""), "sha256": h,
                         "origin": {"repo": PINS["adc"][0], "commit": PINS["adc"][1], "path": rel_src, "sha256": h, "vector_id": None},
-                        "copyright": "Copyright (c) 2026 Stian Skogbrott", "license": "MIT", "authors": [AUTHOR],
+                        "copyright": "Copyright (c) 2026 Stian Skogbrott", "license": "MIT" if fn in {"mandate-vectors.json", "mandate-vectors-grant-bound.json"} else "BUSL-1.1", "authors": [AUTHOR],
                         "ai_assistance": ai_trailers(A, rel_src) or None, "expected_source": None, "lifecycle": "frozen", "modified": False})
         suites[P].append({"suite": suite, "cases": n, "file_sha256": h, "source_path": rel_src})
     # ---- AACP (filtered, derived suite aacp-own-v1)
@@ -124,7 +125,7 @@ def main():
     suites[P].append({"suite": "aacp-own-v1", "cases": total, "derived_from": "aacp-reference-vectors-v1 (MANIFEST sha256 " + AACP_MANIFEST_SHA + "); that suite's digest does not apply"})
 
     # ---- per package: provenance, suites.json, MANIFEST, SHA256SUMS
-    for P, M, lic in (("remora-research-vectors", "remora_research_vectors", "BUSL-1.1"), ("aacp-reference-vectors", "aacp_reference_vectors", "Apache-2.0"), ("adc-reference-vectors", "adc_reference_vectors", "MIT")):
+    for P, M, lic in (("remora-research-vectors", "remora_research_vectors", "BUSL-1.1"), ("aacp-reference-vectors", "aacp_reference_vectors", "Apache-2.0"), ("adc-reference-vectors", "adc_reference_vectors", "MIT AND BUSL-1.1")):
         pre = f"packages/{P}/"
         files[pre + f"provenance/provenance.json"] = (json.dumps(prov[P], indent=2, ensure_ascii=False) + "\n").encode()
         rows = "\n".join(f"| `{r['path']}` | {r['origin']['vector_id'] or ''} | `{r['sha256'][:12]}` | {r['origin']['path']} | {', '.join(r['ai_assistance']) if r['ai_assistance'] else '-'} |" for r in prov[P])
@@ -137,7 +138,7 @@ def main():
         man = {"package": P, "version": ver, "license": lic, "files": [{"path": k[len(pre + f"src/{M}/"):], "sha256": sha(files[k])} for k in datafiles]}
         man["package_digest"] = "sha256:" + sha("\n".join(f"{f['sha256']}  {f['path']}" for f in man["files"]).encode())
         files[pre + f"src/{M}/data/MANIFEST.json"] = (json.dumps(man, indent=2) + "\n").encode()
-        files[pre + f"src/{M}/_pin.py"] = (f"# SPDX-License-Identifier: {lic}\n# Written by tools/build.py: the package_digest of data/MANIFEST.json, pinned in code so verify() is not anchored only in the data it checks.\nPACKAGE_DIGEST = \"{man['package_digest']}\"\n").encode()
+        files[pre + f"src/{M}/_pin.py"] = (f"# SPDX-License-Identifier: {'MIT' if P == 'adc-reference-vectors' else lic}\n# Written by tools/build.py: the package_digest of data/MANIFEST.json, pinned in code so verify() is not anchored only in the data it checks.\nPACKAGE_DIGEST = \"{man['package_digest']}\"\n").encode()
         allf = sorted(k for k in files if k.startswith(pre + f"src/{M}/data/") and not k.endswith("SHA256SUMS"))
         files[pre + f"src/{M}/data/SHA256SUMS"] = "".join(f"{sha(files[k])}  {k[len(pre + f'src/{M}/data/'):]}\n" for k in allf).encode()
 
