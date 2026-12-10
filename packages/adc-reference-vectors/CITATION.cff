@@ -7,7 +7,7 @@ authors:
     given-names: Stian
     orcid: "https://orcid.org/0009-0007-0632-0100"
 version: "0.1.4"
-license: MIT
+abstract: "Mixed-license distribution: MIT for the two mandate suites and wrapper, BUSL-1.1 for the action-authorization and canonical-json vectors. See the shipped licence texts and per-file provenance."
 repository-code: "https://github.com/darklordVirtual/reference-vectors"
 url: "https://pypi.org/project/adc-reference-vectors/0.1.4/"
 references:
