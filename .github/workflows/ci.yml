@@ -15,4 +15,6 @@ jobs:
       - run: ruff check packages && mypy --strict packages/${{ matrix.pkg }}/src
       - run: pip install packages/${{ matrix.pkg }} && pytest packages/${{ matrix.pkg }}/tests
       - run: cd packages/${{ matrix.pkg }} && python -m build && twine check --strict dist/*
+      - if: matrix.pkg == 'remora-research-vectors'
+        run: python tools/check_remora_distribution.py packages/remora-research-vectors/dist
       - run: reuse lint
