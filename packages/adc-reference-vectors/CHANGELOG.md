@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (unreleased)
+
+Metadata and citation only; frozen vector bytes and package_digest unchanged. Include package-specific citation, ORCID, upstream project DOI and per-file provenance in both wheel and sdist.
+
 ## 0.1.3
 
 Vectors unchanged (same `package_digest`).
